@@ -1,0 +1,13 @@
+<div class="container mt-5">
+  <div class="card">
+    <div class="card-body">
+      <h3>🎉 ¡Bienvenido al Dashboard!</h3>
+      <p *ngIf="user">
+        <strong>Nombre:</strong> {{ user.fullName }}<br>
+        <strong>Email:</strong> {{ user.email }}
+      </p>
+
+      <button class="btn btn-danger mt-3" (click)="logout()">Cerrar sesión</button>
+    </div>
+  </div>
+</div>
